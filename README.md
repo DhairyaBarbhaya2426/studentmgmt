@@ -1,0 +1,2 @@
+# studentmgmt
+student management system
